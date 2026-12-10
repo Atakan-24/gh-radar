@@ -221,5 +221,4 @@ test, not by re-reading the regex.
 
 ## License
 
-All rights reserved. Published to be read as a work sample — not licensed
-for reuse, redistribution or modification.
+MIT, see [LICENSE](LICENSE).
